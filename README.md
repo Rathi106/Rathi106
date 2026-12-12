@@ -24,5 +24,4 @@
 
 ### Connect With Me
 - GitHub: https://github.com/Rathi106
-- LinkedIn: www.linkedin.com/in/
-manmohan-rathi-909994371
+- LinkedIn: www.linkedin.com/in/manmohan-rathi-909994371
